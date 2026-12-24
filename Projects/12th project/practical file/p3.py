@@ -3,11 +3,13 @@
 l = []
 
 def insert():
-    x = input("Data to insert: ")
-    l.append(x)
+    n = int(input("number of elements to insert: "))
+    for i in range(n):
+        x = input("element: ")
+        l.append(x)
 
 def delete():
-    x = input("Data to delete: ")
+    x = input("element to delete: ")
     if x in l:
         l.remove(x)
         print(x, 'was deleted')

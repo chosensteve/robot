@@ -5,12 +5,9 @@ T = ()
 def Create():
     global T
     l = []
-    while True:
-        n = input("Number to add ('q' to quit): ").lower()
-        if n == 'q':
-            break
-        else:
-            l.append(int(n))
+    n = int(input("number of elements: "))
+    for i in range(n):
+        l.append(int(input("element: ")))
     T = tuple(l)
 
 def Display():

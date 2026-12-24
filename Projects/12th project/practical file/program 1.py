@@ -11,5 +11,5 @@ def digit_sum(n):
     print(s)
 
 
-x = 0
+x = int(input('Number: '))
 digit_sum(x)
