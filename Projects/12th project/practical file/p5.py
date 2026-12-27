@@ -7,7 +7,7 @@ def Add():
     n = int(input('Number of Items: '))
     for i in range(n):
         key = input('Key: ')
-        value = int(input('Value: '))
+        value = input('Value: ')
         D[key] = value
 
 def Display(): 

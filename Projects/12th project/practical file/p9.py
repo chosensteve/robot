@@ -7,8 +7,6 @@ f = open(file, 'r')
 word = f.read().split()
 f.close()
 
-print(word)
-
 l = ''
 for i in word:
     print(i)
