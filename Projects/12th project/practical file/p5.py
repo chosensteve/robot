@@ -1,27 +1,28 @@
-#Write a Python program to create a dictionary whose keys are student names and whose values are their total marks out of 100. Perform the following operations using the dictionary:
-#(a) Ask the user to enter a student's name and display their marks (or an appropriate message if not found).
-#(b) Print all the student names in alphabetical order.
-#(c) Update the marks of an existing student (or add them as a new entry if not found).
-#(d) Print all the (key-value) pairs sorted by marks in ascending order.
+#Write a menu driven program to create a dictionary, display dictionary, search a key
 
 D = {}
 
 def Add():
     global D
-    name = input('Name: ')
-    marks = int(input('Marks: '))
-    D[name] = marks
+    n = int(input('Number of Items: '))
+    for i in range(n):
+        key = input('Key: ')
+        value = int(input('Value: '))
+        D[key] = value
 
-def Display():
+def Display(): 
     print(D)
+
+def Search():
+    key = input('Key: ')
+    print(D[key])
 
 def menu():
     while True:
         print("0.Exit")
-        print("1.Add Student")
-        print("2.Display List of student and marks")
-        print("3.Search Student Marks")
-        print("4.Update Student Marks")
+        print("1.Add Item")
+        print("2.Display Items")
+        print("3.Search Key")
     
         c = int(input("Option: "))
         print()

@@ -1,13 +1,13 @@
-#Write a menu-driven program in Python to perform basic operations on a tuple, allowing the user to find the maximum element, count the occurrences of a specified item, display all elements, and exit the program.
+#Write a menu-driven program to create a tuple of integers, find the maximum element, count the occurrences of an integer, display all elements.
 
 T = ()
 
 def Create():
     global T
     l = []
-    n = int(input("number of elements: "))
+    n = int(input("number of integers: "))
     for i in range(n):
-        l.append(int(input("element: ")))
+        l.append(int(input("integer: ")))
     T = tuple(l)
 
 def Display():
@@ -29,7 +29,7 @@ def menu():
         print("0.Exit")
         print("1.Create Tuple")
         print("2.Display Elements")
-        print("3.Find Maximum Elelment")
+        print("3.Find Maximum Element")
         print("4.Count Element")
     
         c = int(input("Option: "))
